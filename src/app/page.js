@@ -28,10 +28,10 @@ export default function Home() {
         <HomeInteractiveExplorations />
      
         <CircleLiving />
-        <PrivacyAccessibility />
         <Features />
         <HowItWorks />
         <Comparison />
+        <PrivacyAccessibility />
         <AskHolly />
         <FaqSection />
         <DownloadCta />

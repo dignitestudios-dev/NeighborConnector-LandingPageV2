@@ -107,7 +107,7 @@ export default function OutreachMaterialsPage() {
                     </span>
                   </div>
                   <h3 className="font-serif text-xl font-bold text-[#1D2A29]">
-                    Block Association &amp; Church Group Notice
+                    Association Notices
                   </h3>
                   <p className="mt-2 text-sm text-[#4A5D5A] leading-relaxed">
                     Formal blurbs formatted for HOA newsletters, bulletin inserts, community boards and civic gatherings.
