@@ -66,7 +66,9 @@ export function Footer() {
           </nav>
 
           <nav aria-label="Why & Guides Navigation">
-            <h2 className="text-sm font-semibold text-ink">Discover.Build.Connect</h2>
+            <h2 className="text-sm font-semibold text-ink">
+              Discover <span className="mx-1" aria-hidden="true">&bull;</span> Build <span className="mx-1" aria-hidden="true">&bull;</span> Connect
+            </h2>
             <ul className="mt-4 space-y-3">
               <li>
                 <Link

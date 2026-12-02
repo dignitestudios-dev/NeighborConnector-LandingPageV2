@@ -182,7 +182,7 @@ export function CircleLiving() {
               Build your Circles before you need them.
             </h3>
             <p className="mt-3.5 text-base sm:text-lg leading-relaxed text-ink-soft max-w-2xl mx-auto">
-              Your relationships are the heart of Circle Living™. NeighborConnector™ makes it easier to bring people together in small, trusted Circles. Your Circles might include family, friends, neighbors, church friends, walking partners, or people you enjoy spending time with.
+              Your relationships are the heart of Circle Living™. NeighborConnector™ makes it easier to bring people together in small, trusted Circles. Your Circles might include family, friends, neighbors, church friends, walking partners or people you enjoy spending time with.
             </p>
           </div>
         </Reveal>
